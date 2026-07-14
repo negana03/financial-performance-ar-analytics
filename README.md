@@ -111,7 +111,10 @@ Then follow `export/power_bi_build_guide.md` to import the CSVs into Power BI, b
 
 ## Tech stack
 
-`SQL` (SQLite: CTEs, window functions, aggregations) · `Python` (pandas, Faker: data generation and transformation) · `pytest` (automated data quality checks) · `Power BI` (star schema, DAX, drill-through, bookmarks, custom tooltips)
+· `SQL` (SQLite: CTEs, window functions, aggregations) 
+· `Python` (pandas, Faker: data generation and transformation) 
+· `pytest` (automated data quality checks) 
+· `Power BI` (star schema, DAX, drill-through, bookmarks, custom tooltips)
 
 ## A note on the data
 
