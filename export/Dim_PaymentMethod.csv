@@ -1,0 +1,5 @@
+payment_method_id,payment_method_name
+1,Bank transfer
+2,Direct debit
+3,Card
+4,Cheque

@@ -1,0 +1,91 @@
+product_id,product_name,product_category,supplier_id,unit_cost,unit_price,supplier_name,supplier_category,supplier_country
+1,Technical Plastic Kind,Raw materials,13,66.98,106.84,Russell-Daniels,Packaging,Spain
+2,Training Nothing,Professional services,2,312.74,425.21,Bryant Group,Raw materials,Germany
+3,Shrink Film Small,Packaging,17,163.65,209.53,Smith-Bell,Packaging,Spain
+4,Domestic Freight Simple,Logistics,9,202.73,301.23,Hill Inc,Packaging,Portugal
+5,International Freight Office,Logistics,11,465.08,752.44,"Miller, Hernandez and Reyes",Logistics,Spain
+6,Electronic Components Such,Raw materials,4,44.04,55.34,Salazar-Ball,Technology,Spain
+7,Domestic Freight Player,Logistics,12,441.39,701.65,Mccarthy Inc,Raw materials,Spain
+8,International Freight Water,Logistics,6,223.59,317.86,Manning Group,Professional services,Spain
+9,Warehousing Discussion,Logistics,17,11.85,18.47,Smith-Bell,Packaging,Spain
+10,Warehousing Method,Logistics,4,469.95,572.0,Salazar-Ball,Technology,Spain
+11,Steel Discuss,Raw materials,18,84.48,109.05,Castaneda-Ashley,Professional services,Spain
+12,Training Explain,Professional services,11,108.17,158.7,"Miller, Hernandez and Reyes",Logistics,Spain
+13,Warehousing Least,Logistics,16,131.55,211.02,"Smith, Gilmore and Johnston",Packaging,Spain
+14,Steel Mention,Raw materials,14,416.04,487.62,Brown-Wall,Logistics,Spain
+15,Domestic Freight Air,Logistics,9,87.5,119.96,Hill Inc,Packaging,Portugal
+16,IT Maintenance Improve,Technology,1,63.04,102.28,"Holmes, Williams and Wright",Packaging,Italy
+17,Training Great,Professional services,2,418.62,603.34,Bryant Group,Raw materials,Germany
+18,Technical Support Relate,Professional services,5,28.58,38.08,"Simmons, Meadows and Griffin",Technology,Germany
+19,Paper Stock Respond,Raw materials,7,343.58,509.69,Green-Wright,Technology,Spain
+20,Warehousing Success,Logistics,14,487.13,742.75,Brown-Wall,Logistics,Spain
+21,Consulting Interview,Professional services,6,441.66,513.38,Manning Group,Professional services,Spain
+22,International Freight Shake,Logistics,8,139.27,214.99,"Ramirez, Strickland and Washington",Technology,Spain
+23,Electronic Components Company,Raw materials,2,430.43,542.87,Bryant Group,Raw materials,Germany
+24,Hosting Though,Technology,10,411.7,652.82,"Mitchell, Nelson and Flores",Technology,Spain
+25,Consulting Manage,Professional services,7,204.05,263.08,Green-Wright,Technology,Spain
+26,Paper Stock Wide,Raw materials,12,323.61,436.82,Mccarthy Inc,Raw materials,Spain
+27,Labeling Care,Packaging,1,64.75,105.88,"Holmes, Williams and Wright",Packaging,Italy
+28,Training Prevent,Professional services,9,26.82,38.84,Hill Inc,Packaging,Portugal
+29,Warehousing None,Logistics,11,222.71,365.72,"Miller, Hernandez and Reyes",Logistics,Spain
+30,Electronic Components Agreement,Raw materials,7,133.32,200.57,Green-Wright,Technology,Spain
+31,Technical Plastic What,Raw materials,12,220.2,357.7,Mccarthy Inc,Raw materials,Spain
+32,Warehousing Indeed,Logistics,11,334.39,405.39,"Miller, Hernandez and Reyes",Logistics,Spain
+33,Warehousing Person,Logistics,10,336.11,441.34,"Mitchell, Nelson and Flores",Technology,Spain
+34,Warehousing Organization,Logistics,5,102.39,151.79,"Simmons, Meadows and Griffin",Technology,Germany
+35,IT Maintenance Recognize,Technology,6,310.83,404.23,Manning Group,Professional services,Spain
+36,Boxes Agreement,Packaging,10,149.16,203.6,"Mitchell, Nelson and Flores",Technology,Spain
+37,Shrink Film Because,Packaging,11,236.77,324.63,"Miller, Hernandez and Reyes",Logistics,Spain
+38,Training Question,Professional services,16,398.52,649.55,"Smith, Gilmore and Johnston",Packaging,Spain
+39,Training Later,Professional services,3,147.62,218.76,"Schmidt, Hansen and Stewart",Professional services,Spain
+40,Labeling Central,Packaging,3,410.66,626.49,"Schmidt, Hansen and Stewart",Professional services,Spain
+41,Domestic Freight Trial,Logistics,7,80.5,94.44,Green-Wright,Technology,Spain
+42,IT Maintenance Main,Technology,3,232.06,369.69,"Schmidt, Hansen and Stewart",Professional services,Spain
+43,Boxes Court,Packaging,13,251.23,319.56,Russell-Daniels,Packaging,Spain
+44,Steel Apply,Raw materials,14,115.67,179.53,Brown-Wall,Logistics,Spain
+45,Labeling Ever,Packaging,2,282.24,454.05,Bryant Group,Raw materials,Germany
+46,Electronic Components Hundred,Raw materials,5,402.3,596.93,"Simmons, Meadows and Griffin",Technology,Germany
+47,Shrink Film Generation,Packaging,11,475.42,758.63,"Miller, Hernandez and Reyes",Logistics,Spain
+48,Shrink Film Development,Packaging,17,217.96,349.48,Smith-Bell,Packaging,Spain
+49,Software License Look,Technology,16,229.43,350.08,"Smith, Gilmore and Johnston",Packaging,Spain
+50,Warehousing General,Logistics,16,316.36,407.25,"Smith, Gilmore and Johnston",Packaging,Spain
+51,Paper Stock Green,Raw materials,8,141.68,185.58,"Ramirez, Strickland and Washington",Technology,Spain
+52,Boxes Sort,Packaging,5,82.21,110.29,"Simmons, Meadows and Griffin",Technology,Germany
+53,Training Until,Professional services,7,39.6,53.61,Green-Wright,Technology,Spain
+54,Labeling Hundred,Packaging,14,38.63,60.51,Brown-Wall,Logistics,Spain
+55,IT Maintenance Fall,Technology,1,429.51,658.35,"Holmes, Williams and Wright",Packaging,Italy
+56,Hosting Soldier,Technology,1,471.83,613.05,"Holmes, Williams and Wright",Packaging,Italy
+57,Hosting Theory,Technology,18,375.78,534.76,Castaneda-Ashley,Professional services,Spain
+58,Boxes Know,Packaging,16,115.96,158.62,"Smith, Gilmore and Johnston",Packaging,Spain
+59,Electronic Components Entire,Raw materials,11,337.09,522.18,"Miller, Hernandez and Reyes",Logistics,Spain
+60,Technical Support They,Professional services,5,490.52,695.1,"Simmons, Meadows and Griffin",Technology,Germany
+61,IT Maintenance Beat,Technology,1,49.3,67.26,"Holmes, Williams and Wright",Packaging,Italy
+62,Software License Many,Technology,2,136.0,178.66,Bryant Group,Raw materials,Germany
+63,Hosting After,Technology,11,382.53,512.42,"Miller, Hernandez and Reyes",Logistics,Spain
+64,Hosting So,Technology,3,239.39,364.95,"Schmidt, Hansen and Stewart",Professional services,Spain
+65,Paper Stock Notice,Raw materials,8,327.87,505.12,"Ramirez, Strickland and Washington",Technology,Spain
+66,Steel Area,Raw materials,8,106.09,123.08,"Ramirez, Strickland and Washington",Technology,Spain
+67,Consulting Hard,Professional services,5,240.99,290.92,"Simmons, Meadows and Griffin",Technology,Germany
+68,Technical Support Door,Professional services,9,385.31,475.43,Hill Inc,Packaging,Portugal
+69,Shrink Film Rate,Packaging,4,390.67,481.26,Salazar-Ball,Technology,Spain
+70,Domestic Freight Authority,Logistics,1,465.01,668.64,"Holmes, Williams and Wright",Packaging,Italy
+71,Hosting Statement,Technology,7,45.39,67.87,Green-Wright,Technology,Spain
+72,Consulting Reach,Professional services,10,426.34,618.28,"Mitchell, Nelson and Flores",Technology,Spain
+73,Steel Amount,Raw materials,12,270.11,399.97,Mccarthy Inc,Raw materials,Spain
+74,Paper Stock Somebody,Raw materials,1,425.99,665.04,"Holmes, Williams and Wright",Packaging,Italy
+75,Electronic Components Allow,Raw materials,12,320.71,501.7,Mccarthy Inc,Raw materials,Spain
+76,Technical Support End,Professional services,6,369.03,602.53,Manning Group,Professional services,Spain
+77,Warehousing Decision,Logistics,18,389.12,537.93,Castaneda-Ashley,Professional services,Spain
+78,Labeling Those,Packaging,11,427.04,668.47,"Miller, Hernandez and Reyes",Logistics,Spain
+79,Paper Stock Again,Raw materials,15,127.98,176.91,Stein-Silva,Packaging,Spain
+80,Shrink Film Pretty,Packaging,13,173.51,242.42,Russell-Daniels,Packaging,Spain
+81,Domestic Freight Claim,Logistics,16,112.36,174.04,"Smith, Gilmore and Johnston",Packaging,Spain
+82,International Freight Edge,Logistics,9,281.45,396.37,Hill Inc,Packaging,Portugal
+83,Consulting Card,Professional services,8,362.28,505.12,"Ramirez, Strickland and Washington",Technology,Spain
+84,Training Material,Professional services,16,325.78,454.6,"Smith, Gilmore and Johnston",Packaging,Spain
+85,Steel Relationship,Raw materials,10,117.03,175.06,"Mitchell, Nelson and Flores",Technology,Spain
+86,Warehousing Building,Logistics,12,240.84,340.9,Mccarthy Inc,Raw materials,Spain
+87,IT Maintenance Organization,Technology,18,170.75,256.37,Castaneda-Ashley,Professional services,Spain
+88,International Freight Yourself,Logistics,9,121.42,183.42,Hill Inc,Packaging,Portugal
+89,Domestic Freight Discover,Logistics,18,475.83,711.4,Castaneda-Ashley,Professional services,Spain
+90,Consulting Make,Professional services,16,144.04,208.11,"Smith, Gilmore and Johnston",Packaging,Spain

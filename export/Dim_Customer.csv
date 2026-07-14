@@ -1,0 +1,61 @@
+customer_id,customer_name,sector,segment,country,city,signup_date
+1,"Stevens, Martinez and Nielsen",Retail,SMB,Spain,New Kellystad,2018-05-15
+2,Bush Inc,Logistics,Mid-Market,Spain,Port Keith,2022-11-29
+3,Delacruz Group,Retail,Mid-Market,Portugal,Shawnstad,2018-09-05
+4,Kelly-Santiago,Logistics,SMB,Spain,New Cynthiaside,2019-05-21
+5,Ford LLC,Healthcare,SMB,Spain,Lake Mark,2020-01-31
+6,Underwood LLC,Healthcare,SMB,France,Adamsborough,2018-06-23
+7,"Edwards, Rios and Foster",Retail,Mid-Market,Portugal,Thomasberg,2022-10-29
+8,"Hoffman, Baker and Richards",Logistics,Mid-Market,Spain,Coxberg,2020-02-06
+9,Davis-Williams,Healthcare,SMB,Spain,East Courtneychester,2022-05-03
+10,Cruz PLC,Retail,Mid-Market,Spain,Riceside,2023-01-27
+11,"Le, Maldonado and Herrera",Manufacturing,Mid-Market,France,Kaylamouth,2018-02-05
+12,Graham-Chavez,Logistics,Enterprise,Spain,Teresaburgh,2018-12-13
+13,Harrell LLC,Healthcare,Mid-Market,Spain,East Nathaniel,2022-04-27
+14,"Ashley, Nielsen and Sellers",Construction,SMB,Portugal,Tracyville,2019-05-17
+15,Allen-Allen,Manufacturing,Mid-Market,Spain,North Jessicaland,2021-02-01
+16,Anderson Group,Food & Beverage,SMB,Spain,West Allison,2022-07-14
+17,Brandt-Hickman,Food & Beverage,SMB,Spain,Lake Larry,2023-02-28
+18,Lam-Hayes,Retail,Mid-Market,Spain,East Caleb,2021-03-06
+19,"Spencer, Chapman and Smith",Healthcare,SMB,Spain,East Carloston,2018-03-07
+20,Palmer LLC,Healthcare,SMB,Spain,Lewisberg,2020-10-23
+21,"Kennedy, Mueller and Aguirre",Education,SMB,Spain,North Collin,2022-11-10
+22,Henderson-Owens,Construction,SMB,Portugal,Lake Deniseville,2021-09-01
+23,Chandler-Mcbride,Logistics,SMB,Spain,East Jamesside,2018-07-08
+24,Henderson LLC,Technology,Enterprise,Spain,Wrightland,2021-10-25
+25,"Garcia, Pearson and Fernandez",Retail,SMB,France,North Sarabury,2021-10-08
+26,Tucker-Lewis,Technology,SMB,Portugal,Barreraburgh,2019-06-01
+27,Galloway LLC,Manufacturing,SMB,Spain,Mitchellside,2021-03-23
+28,Lee and Sons,Education,Mid-Market,Spain,New Jillton,2022-02-21
+29,Williams Group,Retail,Enterprise,Spain,North Susan,2020-09-01
+30,Jones Inc,Construction,SMB,Portugal,South David,2018-09-06
+31,Riley Inc,Construction,SMB,Spain,South Dianeshire,2022-11-05
+32,Donovan-Harris,Construction,SMB,Germany,Johnfurt,2022-06-13
+33,"Brewer, Bryant and Hickman",Manufacturing,Mid-Market,France,North Stephenshire,2019-02-11
+34,Medina PLC,Food & Beverage,SMB,Spain,Davidstad,2018-11-07
+35,Wood and Sons,Retail,Mid-Market,Spain,Bassport,2018-08-02
+36,"Rice, Contreras and Spencer",Manufacturing,SMB,Italy,East Josephville,2023-03-16
+37,Nelson PLC,Construction,Enterprise,Spain,Lake Matthew,2022-09-15
+38,Wagner-King,Manufacturing,SMB,Spain,North Cynthiaview,2023-05-25
+39,Cook and Sons,Manufacturing,SMB,Germany,Evanmouth,2018-05-17
+40,"Patterson, Smith and Jones",Technology,Mid-Market,Spain,New Barry,2022-09-11
+41,"Tran, Jordan and Williams",Technology,SMB,Spain,Rachelton,2021-02-21
+42,Fleming Ltd,Logistics,Enterprise,Germany,West Kimberlychester,2021-01-16
+43,"Moore, Spears and Hancock",Food & Beverage,Enterprise,Portugal,South Angel,2023-04-13
+44,Pham-Shields,Healthcare,SMB,Spain,West Erik,2020-10-29
+45,Brennan-Garrison,Manufacturing,Mid-Market,Spain,East Lisa,2018-12-02
+46,Torres-Pope,Retail,SMB,Spain,East Andrew,2021-12-01
+47,Murphy-Lin,Food & Beverage,SMB,Spain,Michaelhaven,2019-08-24
+48,"Zavala, Herrera and Crosby",Retail,Mid-Market,Spain,West Gregoryview,2021-05-26
+49,Carlson LLC,Healthcare,Enterprise,Spain,Samuelhaven,2018-04-29
+50,Lam-Lee,Education,SMB,Spain,Lake Ryanhaven,2018-12-26
+51,"Ball, Harmon and Lambert",Education,SMB,Spain,Ryanmouth,2022-07-31
+52,Alvarado-Martinez,Logistics,SMB,Spain,Williamchester,2023-04-21
+53,Terry-Spencer,Logistics,SMB,Spain,South Elizabeth,2020-10-10
+54,"Adkins, Thompson and Carroll",Retail,SMB,Spain,Kelleytown,2021-03-23
+55,Clark-Floyd,Manufacturing,Enterprise,Spain,Stevenmouth,2020-08-02
+56,"Kennedy, Santana and Flynn",Manufacturing,Mid-Market,Spain,Lake Christopher,2019-10-26
+57,"Schultz, Rogers and Cardenas",Education,SMB,Spain,Lake Lance,2022-05-21
+58,Johnson and Sons,Education,SMB,Spain,Carrland,2019-09-11
+59,Mercado-Johnston,Education,Enterprise,France,Snyderbury,2021-11-15
+60,"Watts, Stafford and Dalton",Manufacturing,Enterprise,Spain,Port Ronaldburgh,2019-04-04
